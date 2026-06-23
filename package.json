@@ -36,7 +36,7 @@
         "browserify-replace":     "1.1.0",
         "source-map-support":     "0.5.21",
         "grunt-eslint":           "24.0.1",
-        "@babel/core":            "7.20.12",
+        "@babel/core":            "7.29.6",
         "eslint":                 "8.32.0",
         "eslint-config-standard": "17.0.0",
         "eslint-plugin-promise":  "6.1.1",
